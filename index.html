@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Data Structure Assignment</title>
+</head>
+
+<body>
+
+<h1>Data Structure Algorithms</h1>
+
+<h2>Problem 1: Sum of Distinct Elements Using Arrays</h2>
+
+<p>
+Algorithm SumDistinct <br><br>
+
+Input: A[] (Set1), B[] (Set2), n, m <br>
+Output: Sum of distinct elements <br><br>
+
+Begin <br><br>
+
+sum ← 0 <br><br>
+
+For i ← 0 to n-1 do <br>
+found ← false <br><br>
+
+For j ← 0 to m-1 do <br>
+If A[i] = B[j] then <br>
+found ← true <br>
+End If <br>
+End For <br><br>
+
+If found = false then <br>
+sum ← sum + A[i] <br>
+End If <br>
+End For <br><br>
+
+For i ← 0 to m-1 do <br>
+found ← false <br><br>
+
+For j ← 0 to n-1 do <br>
+If B[i] = A[j] then <br>
+found ← true <br>
+End If <br>
+End For <br><br>
+
+If found = false then <br>
+sum ← sum + B[i] <br>
+End If <br>
+End For <br><br>
+
+Print sum <br><br>
+
+End
+</p>
+
+
+<h2>Problem 2: Dot Product</h2>
+
+<p>
+Procedure dot_product(v1[], v2[], n, ps) <br><br>
+
+Begin <br>
+ps ← 0 <br><br>
+
+For i ← 0 to n-1 do <br>
+ps ← ps + v1[i] * v2[i] <br>
+End For <br><br>
+
+End
+</p>
+
+
+<h2>Algorithm to Check Orthogonal Vectors</h2>
+
+<p>
+Algorithm OrthogonalVectors <br><br>
+
+For k ← 1 to n do <br><br>
+
+Read size <br>
+Declare v1[size], v2[size] <br><br>
+
+Read elements of v1 <br>
+Read elements of v2 <br><br>
+
+Call dot_product(v1, v2, size, ps) <br><br>
+
+If ps = 0 then <br>
+Print "Vectors are Orthogonal" <br>
+Else <br>
+Print "Vectors are Not Orthogonal" <br>
+End If <br><br>
+
+End For <br><br>
+
+End
+</p>
+
+</body>
+</html>
